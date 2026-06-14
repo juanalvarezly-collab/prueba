@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BiblioCECAR – Dashboard</title>
+  <link rel="stylesheet" href="../css/estilos.css" />
+  <script src="../js/configuracion.js"></script>
+</head>
+<body onload="cargarConfiguracion()">
+<div class="layout">
+
+  <aside class="sidebar">
+    <div class="sidebar-titulo">BiblioCECAR</div>
+    <div class="sidebar-seccion">Principal</div>
+    <nav class="sidebar-menu">
+      <a href="dashboard.html" class="activo"><span class="icono">🏠</span> Dashboard</a>
+      <a href="libros.html"><span class="icono">📚</span> Libros</a>
+      <a href="lotes.html"><span class="icono">📦</span> Lotes</a>
+      <a href="ventas.html"><span class="icono">📈</span> Ventas</a>
+      <a href="clientes.html"><span class="icono">👥</span> Clientes</a>
+      <a href="inventario.html"><span class="icono">🗂️</span> Inventario</a>
+    </nav>
+    <div class="sidebar-usuario">
+      <div class="avatar">U</div>
+      <div class="info">
+        <div class="nombre">USUARIO</div>
+        <div class="correo">usuario@cecar.edu</div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="contenido">
+    <div class="encabezado">Bienvenido, Usuario!</div>
+
+    <div class="pagina">
+
+      <div class="stats">
+        <div class="stat">
+          <div class="numero">232</div>
+          <div class="etiqueta">Libros registrados</div>
+          <div class="tipo">LIBROS</div>
+        </div>
+        <div class="stat">
+          <div class="numero">47</div>
+          <div class="etiqueta">Clientes activos</div>
+          <div class="tipo">CLIENTE</div>
+        </div>
+        <div class="stat">
+          <div class="numero">25</div>
+          <div class="etiqueta">Ventas del mes</div>
+          <div class="tipo">VENTA</div>
+        </div>
+        <div class="stat">
+          <div class="numero">303</div>
+          <div class="etiqueta">Unidades en stock</div>
+          <div class="tipo">UNIDADES</div>
+        </div>
+      </div>
+
+      <div class="paneles">
+        <div class="panel">
+          <div class="panel-cab">Ventas</div>
+          <div class="panel-cuerpo">
+            <div class="barras">
+              <div class="barra-wrap"><div class="barra" style="height:40px;"></div><span class="barra-texto">Ene</span></div>
+              <div class="barra-wrap"><div class="barra" style="height:65px;"></div><span class="barra-texto">Feb</span></div>
+              <div class="barra-wrap"><div class="barra baja" style="height:20px;"></div><span class="barra-texto">Mar</span></div>
+              <div class="barra-wrap"><div class="barra" style="height:55px;"></div><span class="barra-texto">Abr</span></div>
+              <div class="barra-wrap"><div class="barra" style="height:72px;"></div><span class="barra-texto">May</span></div>
+              <div class="barra-wrap"><div class="barra" style="height:80px;"></div><span class="barra-texto">Jun</span></div>
+              <div class="barra-wrap"><div class="barra" style="height:90px;"></div><span class="barra-texto">Jul</span></div>
+            </div>
+            <div style="font-size:10px; color:#999; margin-top:6px;">0 10 20 30 40</div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-cab">Acceso Rapido <a href="#" class="ver">VER</a></div>
+          <div class="panel-cuerpo">
+            <div class="acceso-grid">
+              <a href="libros.html" class="acceso-btn">📚 Nuevo Libro</a>
+              <a href="ventas.html" class="acceso-btn">📈 Nueva Venta</a>
+              <a href="inventario_ingreso.html" class="acceso-btn">🗂️ Inventario</a>
+              <a href="inventario.html" class="acceso-btn">👁 Ver Inventario</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex-entre mb16">
+        <span class="sec-titulo">VENTAS RECIENTES</span>
+        <a href="ventas.html" class="sec-ver">VER TODO</a>
+      </div>
+      <div class="tabla-wrap">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th>COMPROBANTE</th><th>CLIENTE</th><th>FECHA</th><th>LIBROS</th><th>Accion</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>AB-01</td><td>USUARIO1</td><td>Jan 25, 2026</td><td>1</td><td><a href="detalle_venta.html" class="enlace">👁</a></td></tr>
+            <tr><td>AB-02</td><td>USUARIO2</td><td>Jan 18, 2026</td><td>3</td><td><a href="detalle_venta.html" class="enlace">👁</a></td></tr>
+            <tr><td>AB-03</td><td>USUARIO3</td><td>Jan 05, 2026</td><td>4</td><td><a href="detalle_venta.html" class="enlace">👁</a></td></tr>
+            <tr><td>AB-04</td><td>USUARIO4</td><td>Dec 21, 2025</td><td>2</td><td><a href="detalle_venta.html" class="enlace">👁</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BiblioCECAR – Ventas</title>
+  <link rel="stylesheet" href="../css/estilos.css" />
+  <script src="../js/configuracion.js"></script>
+  <script src="../js/api.js"></script>
+</head>
+<body onload="cargarConfiguracion()">
+<div class="layout">
+
+  <aside class="sidebar">
+    <div class="sidebar-titulo">BiblioCECAR</div>
+    <div class="sidebar-seccion">Principal</div>
+    <nav class="sidebar-menu">
+      <a href="dashboard.html"><span class="icono">🏠</span> Dashboard</a>
+      <a href="libros.html"><span class="icono">📚</span> Libros</a>
+      <a href="lotes.html"><span class="icono">📦</span> Lotes</a>
+      <a href="ventas.html" class="activo"><span class="icono">📈</span> Ventas</a>
+      <a href="clientes.html"><span class="icono">👥</span> Clientes</a>
+      <a href="inventario.html"><span class="icono">🗂️</span> Inventario</a>
+    </nav>
+    <div class="sidebar-usuario">
+      <div class="avatar">U</div>
+      <div class="info">
+        <div class="nombre">USUARIO</div>
+        <div class="correo">usuario@cecar.edu</div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="contenido">
+    <div class="pagina">
+      <div class="mod-caja">
+
+        <div class="mod-barra mod-barra-oscuro">
+          <span style="font-size:12px; font-weight:700; color:#fff; text-transform:uppercase;">NUEVA VENTA / LISTADO</span>
+        </div>
+
+        <div class="mod-cuerpo">
+
+          <div class="mod-acciones">
+            <a href="#" class="tab activo">Listado</a>
+            <a href="#" class="tab">+ Nueva Venta</a>
+          </div>
+
+          <div class="buscador">
+            <span>🔍</span>
+            <input type="text" placeholder="Fecha, cliente o libro..." />
+            <button class="btn btn-naranja btn-sm">FILTRAR</button>
+          </div>
+
+          <div class="tabla-wrap mb16">
+            <table class="tabla">
+              <thead>
+                <tr><th>Comprob.</th><th>Cliente</th><th>Item</th><th>Fecha</th><th>Ver</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>VT-0023</td><td>Carlos R.</td><td>2</td><td>26/05</td><td><a href="detalle_venta.html" class="flecha">→</a></td></tr>
+                <tr><td>VT-0022</td><td>Ana M.</td><td>1</td><td>25/05</td><td><a href="detalle_venta.html" class="flecha">→</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="formulario">
+            <div class="form-titulo">FORMULARIO: NUEVA VENTA</div>
+            <div class="fila col2">
+              <div class="campo">
+                <label>CLIENTE <span class="req">*</span></label>
+                <select class="input">
+                  <option value="">* Selec. cliente</option>
+                  <option>Carlos R.</option><option>Ana M.</option>
+                </select>
+              </div>
+              <div class="campo">
+                <label>N° COMPROBANTE</label>
+                <input type="text" class="input" placeholder="Auto-generado" readonly />
+              </div>
+            </div>
+            <div class="fila col1 mt16">
+              <div class="campo">
+                <label>OBSERVACIONES</label>
+                <textarea class="input" rows="2" placeholder="Notas adicionales..."></textarea>
+              </div>
+            </div>
+            <div class="mt16">
+              <div class="form-titulo">ITEMS DE VENTA</div>
+              <div class="fila mt8" style="grid-template-columns: 1fr 1fr 100px 40px; align-items:end; gap:10px;">
+                <div class="campo" style="margin-bottom:0;"><select class="input"><option value="">* Libro</option></select></div>
+                <div class="campo" style="margin-bottom:0;"><select class="input"><option value="">* Lote</option></select></div>
+                <div class="campo" style="margin-bottom:0;"><input type="number" class="input" placeholder="Cant." /></div>
+                <button class="btn btn-naranja" style="height:38px; padding:0 12px;">+</button>
+              </div>
+            </div>
+            <div class="acciones mt16">
+              <button class="btn btn-naranja">REGISTRAR VENTA</button>
+              <button class="btn btn-gris">CANCELAR</button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

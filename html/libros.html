@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BiblioCECAR – Gestion de Libros</title>
+  <link rel="stylesheet" href="../css/estilos.css" />
+  <script src="../js/configuracion.js"></script>
+</head>
+<body onload="cargarConfiguracion()">
+<div class="layout">
+
+  <aside class="sidebar">
+    <div class="sidebar-titulo">BiblioCECAR</div>
+    <div class="sidebar-seccion">Principal</div>
+    <nav class="sidebar-menu">
+      <a href="dashboard.html"><span class="icono">🏠</span> Dashboard</a>
+      <a href="libros.html" class="activo"><span class="icono">📚</span> Libros</a>
+      <a href="lotes.html"><span class="icono">📦</span> Lotes</a>
+      <a href="ventas.html"><span class="icono">📈</span> Ventas</a>
+      <a href="clientes.html"><span class="icono">👥</span> Clientes</a>
+      <a href="inventario.html"><span class="icono">🗂️</span> Inventario</a>
+    </nav>
+    <div class="sidebar-usuario">
+      <div class="avatar">U</div>
+      <div class="info">
+        <div class="nombre">USUARIO</div>
+        <div class="correo">usuario@cecar.edu</div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="contenido">
+    <div class="pagina">
+      <div class="mod-caja">
+
+        <div class="mod-barra">
+          <div class="miga">
+            <span class="normal">BIBLIOCecar</span>
+            <span class="activo">LIBROS</span>
+            <div class="icono-user">👤</div>
+          </div>
+        </div>
+
+        <div class="mod-cuerpo">
+
+          <div class="mod-acciones">
+            <a href="#" class="tab activo">Listado</a>
+            <a href="#" class="tab">+ Nuevo Libro</a>
+          </div>
+
+          <div class="buscador">
+            <input type="text" placeholder="Buscar por nombre, nivel, tipo o edicion..." />
+            <button class="btn btn-naranja btn-sm">FILTRAR</button>
+          </div>
+
+          <div class="tabla-wrap mb16">
+            <table class="tabla">
+              <thead>
+                <tr>
+                  <th>Nombre</th><th>Nivel</th><th>Tipo</th><th>Edicion</th>
+                  <th>Unidades</th><th>Lote</th><th>V.Venta</th><th>Accion</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>El Quijote</td><td>Basico</td><td>1</td><td>2a</td><td>15</td><td>L-01</td><td>$25.000</td><td><span class="enlace">Editar</span></td></tr>
+                <tr><td>Clean Code</td><td>Avanzado</td><td>2</td><td>1a</td><td>8</td><td>L-02</td><td>$65.000</td><td><span class="enlace">Editar</span></td></tr>
+                <tr><td>Cien Anos...</td><td>Medio</td><td>1</td><td>5a</td><td>20</td><td>L-01</td><td>$35.000</td><td><span class="enlace">Editar</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="formulario">
+            <div class="form-titulo">FORMULARIO: NUEVO LIBRO / EDITAR LIBRO</div>
+            <div class="fila col2">
+              <div class="campo"><label>NOMBRE</label><input type="text" class="input" placeholder="Titulo del libro" /></div>
+              <div class="campo"><label>NIVEL</label><input type="text" class="input" placeholder="Basico / Medio..." /></div>
+            </div>
+            <div class="fila col2 mt16">
+              <div class="campo"><label>TIPO</label><input type="text" class="input" placeholder="1 / 2 / 3" /></div>
+              <div class="campo"><label>EDICION</label><input type="text" class="input" placeholder="1a edicion" /></div>
+            </div>
+            <div class="fila col2 mt16">
+              <div class="campo"><label>UNIDADES</label><input type="number" class="input" placeholder="0" /></div>
+              <div class="campo">
+                <label>LOTE</label>
+                <select class="input">
+                  <option value="">- Selec. Lote</option>
+                  <option>L-01</option><option>L-02</option><option>L-03</option>
+                </select>
+              </div>
+            </div>
+            <div class="fila col2 mt16">
+              <div class="campo"><label>V. COMPRA</label><input type="text" class="input" placeholder="$0.00" /></div>
+              <div class="campo"><label>V. VENTA</label><input type="text" class="input" placeholder="$0.00" /></div>
+            </div>
+            <div class="acciones">
+              <button class="btn btn-naranja">GUARDAR</button>
+              <button class="btn btn-gris">CANCELAR</button>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="mod-pie">
+          Busqueda: nombre, nivel, tipo, edicion · Stock: columna de unidades · Acceso: Admin y Bibliotecario
+        </div>
+
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>
